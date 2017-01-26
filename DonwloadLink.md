@@ -26,13 +26,13 @@ DownloadLink#create(**buffer**:TypedArray|ArrayBuffer|Array|String, **options**:
 - Safari では自動ダウンロードは制限されているためユーザが意図的にダウンロードボタンをクリックする必要があります
 - **options** には以下のプロパティを指定できます
 
-    | options   |           |
-    |-----------|-----------|
-    | fileName:String = "default.bin" | ダウンロードファイル名の指定 |
-    | mimeType:String = "application/octet-stream" | MimeType の指定 |
-    | linkText:String = "download" | ダウンロードリンクのテキスト(Safari用) |
-    | linkStyle:String = "DownloadLink" | ダウンロードリンクのCSSクラス名(Safari用) |
-    | parentNode:Node = document.body | ダウンロードリンクの親Node(Safari用) |
+    | property  | default value | 機能 |       
+    |-----------|---------------|------|
+    | fileName:String | "default.bin" | ダウンロードファイル名の指定 |
+    | mimeType:String | "application/octet-stream" | MimeType の指定 |
+    | linkText:String | "download" | ダウンロードリンクのテキスト(Safari用) |
+    | linkStyle:String | "DownloadLink" | ダウンロードリンクのCSSクラス名(Safari用) |
+    | parentNode:Node | document.body | ダウンロードリンクの親Node(Safari用) |
 
 ```js
 if (DownloadLink.ready) {
