@@ -10,8 +10,8 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 ## API
 
 - [new DonwloadLink(...)](#new-downloadlink)
-- [#create](#downloadlinkprototypecreate)
-- [.ready](#downloadlinkready)
+    - [DonwloadLink#create](#downloadlinkprototypecreate)
+    - [DonwloadLink.ready](#downloadlinkready)
 
 
 ## new DownloadLink
