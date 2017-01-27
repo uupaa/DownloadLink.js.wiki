@@ -6,7 +6,7 @@ DownloadLink.js はブラウザ上で生成した Blob データをダウンロ�
 if (DownloadLink.ready) {
     var link = new DownloadLink();
 
-    link.create(new Uint8Array([1,2,3]));
+    link.create([new Uint8Array([1,2,3])]);
 }
 ```
 
