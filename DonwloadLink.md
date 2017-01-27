@@ -20,9 +20,8 @@ new DonwloadLink() でインスタンスを生成します。
 
 ## DownloadLink.prototype.create
 
-DownloadLink#create(**buffer**:TypedArray|ArrayBuffer|Array|String, **options**:Object = null):void でダウンロードリンクを作成し可能ならば自動的にダウンロードを開始します。
+DownloadLink#create(**blob**:Blob, **options**:Object = null):void でダウンロードリンクを作成し可能ならば自動的にダウンロードを開始します。
 
-- **buffer** には `new Blob([...])` に指定可能な値を指定できます
 - Safari では自動ダウンロードは制限されているためユーザが意図的にダウンロードボタンをクリックする必要があります
 - **options** には以下のプロパティを指定できます
 
@@ -36,9 +35,11 @@ DownloadLink#create(**buffer**:TypedArray|ArrayBuffer|Array|String, **options**:
 
 ```js
 if (DownloadLink.ready) {
+    var data = new Uint8Array([ 1, 2, 3 ]);
+    var blob = new Blob([ data ], { type: "application/octet-stream" });
     var link = new DownloadLink();
 
-    link.create(new Uint8Array([1,2,3]), { fileName: "automatic.download" });
+    link.create(blob, { fileName: "automatic.download" });
 }
 ```
 
