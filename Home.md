@@ -4,10 +4,11 @@ DownloadLink.js はブラウザ上で生成した Blob データをダウンロ�
 
 ```js
 if (DownloadLink.ready) {
-    var data = new Uint8Array([1,2,3]); // TypedArray|ArrayBuffer|Array|String
+    var data = new Uint8Array([ 1, 2, 3 ]);
+    var blob = new Blob([ data ], { type: "application/octet-stream" });
     var link = new DownloadLink();
 
-    link.create([data]);
+    link.create(blob, { fileName: "automatic.download" });
 }
 ```
 
