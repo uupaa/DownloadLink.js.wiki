@@ -27,8 +27,7 @@ DownloadLink#create(**blob**:Blob, **options**:Object = null):void でダウン�
 
     | property  | default value | 機能 |       
     |-----------|---------------|------|
-    | fileName:String | "default.bin" | ダウンロードファイル名の指定 |
-    | mimeType:String | "application/octet-stream" | MimeType の指定 |
+    | fileName:String | "unknown" | ダウンロードファイル名の指定 |
     | linkText:String | "download" | ダウンロードリンクのテキスト(Safari用) |
     | linkStyle:String | "DownloadLink" | ダウンロードリンクのCSSクラス名(Safari用) |
     | parentNode:Node | document.body | ダウンロードリンクの親Node(Safari用) |
